@@ -1,0 +1,21 @@
+### Le process
+
+![Schéma du process en cinq étapes : cibler, documenter, préparer, valider et envoyer, garder la trace. Préparer et relancer sont conçus mais pas encore branchés.](/images/projects/prospection-agentique/process.png)
+
+1. **Cibler** — je choisis les structures. L'agent ne démarche personne de sa propre initiative.
+2. **Documenter** — chaque structure et chaque contact est une note reliée aux autres. Hermes a mis en place ce CRM dans le vault en migrant mes fiches depuis Notion.
+3. **Préparer** — à partir du site d'une structure, l'agent propose un angle d'approche et un brouillon de message. *Étape conçue, pas encore branchée.*
+4. **Valider et envoyer** — je relis, je corrige, j'envoie. Cette étape n'est pas automatisée, par choix.
+5. **Garder la trace** — une base Interactions reçoit les échanges et la prochaine étape. Le rappel à sept jours sans réponse, avec un brouillon de relance, est *conçu, pas encore branché.*
+
+### Un vault partagé entre l'agent et moi
+
+![Schéma d'architecture : Telegram permet de parler à Hermes Agent sur le serveur ; le vault Obsidian sur l'ordinateur est synchronisé avec lui par un dépôt git privé.](/images/projects/prospection-agentique/architecture.png)
+
+Obsidian sur mon ordinateur et Hermes sur le serveur travaillent sur le même vault, synchronisé par un dépôt git privé toutes les dix minutes environ. Un fichier `AGENTS.md`, lu par l'agent au début de chaque session, décrit le rôle de chaque dossier et ce qu'il peut y écrire : il dépose ses résultats dans la boîte de réception et ne réécrit pas mes notes de CRM sans que je le demande.
+
+### Les choix qui comptent
+
+- **Le jugement à l'agent, la décision à l'humain.** Lire, résumer et rédiger un premier jet, oui. Envoyer un message, non.
+- **Des fichiers plutôt qu'un outil fermé.** Du Markdown se relit, se corrige et se transporte ; changer d'agent ne fait pas perdre le CRM.
+- **Un accès borné.** Telegram est restreint à mon compte, l'accès à Notion est limité aux pages choisies, et la clé du modèle a un plafond de dépense mensuel.
