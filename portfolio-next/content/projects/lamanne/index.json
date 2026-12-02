@@ -4,7 +4,7 @@
   "ordre": 2,
   "name": "La Manne",
   "longName": "La Manne — Portail agrégateur de contenu",
-  "description": "Portail mobile-first conçu et livré pour l'association La Manne : il rassemble automatiquement événements, églises, radios, actualités et Bible du web chrétien francophone, avec une recherche augmentée par IA.",
+  "description": "Portail mobile-first conçu, livré et maintenu pour l'association La Manne : il rassemble automatiquement événements, églises, radios, actualités, livres, films et Bible du web chrétien francophone, avec une recherche augmentée par IA.",
   "hoverImage": "/images/projects/hover/lamanne/hoverImage.png",
   "tags": [
     "Next.js",
@@ -20,7 +20,7 @@
     {
       "icon": "layers",
       "title": "Agrégation automatique",
-      "description": "Une vingtaine d'adapters (scraping, RSS, ICS, API) alimentent la base par cron, dédoublonnent et purgent le contenu périmé."
+      "description": "Une vingtaine d'adapters (scraping, RSS, ICS, API) alimentent la base par cron, dédoublonnent et purgent le contenu périmé, avec un garde-fou qui bloque la purge si une source change de format."
     },
     {
       "icon": "zap",
@@ -35,7 +35,7 @@
     {
       "icon": "shield",
       "title": "API protégée et admin",
-      "description": "Le site public passe par un proxy qui cache la clé du backend ; sources, libellés et crons sont éditables depuis l'admin."
+      "description": "Le site public passe par un proxy qui cache la clé du backend ; sources (ajoutables sans code), curation, libellés et crons sont gérés depuis l'admin."
     }
   ],
   "screenshots": [

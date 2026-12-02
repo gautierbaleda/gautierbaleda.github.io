@@ -1,8 +1,17 @@
 J'ai organisé le projet en monorepo pnpm + Turborepo avec deux applications Next.js :
 
-- **Backend** : un adapter par source, déclenché par Vercel Cron. Chaque passage normalise les données, les catégorise automatiquement, les dédoublonne et purge ce qui a disparu de la source. Les embeddings pgvector sont générés à l'insertion dans Supabase.
+- **Backend** : un adapter par source, déclenché par Vercel Cron. Chaque passage normalise les données, les catégorise automatiquement (4 catégories, 29 sous-catégories), les dédoublonne et purge ce qui a disparu de la source. Les embeddings pgvector sont générés à l'insertion dans Supabase.
 - **Frontend** : le site public, qui ne parle qu'à un proxy same-origin pour que la clé et l'URL du backend restent côté serveur.
 
-Une règle guide l'ajout de sources : une source n'est intégrée que si elle fonctionne en cron, sans navigateur headless ni jeton qui expire. Tout le reste (libellés, intervalles, bannières, radios) est éditable depuis l'admin, rien n'est codé en dur.
+Une règle guide l'ajout de sources : une source n'est intégrée que si elle fonctionne en cron, sans navigateur headless ni jeton qui expire. Tout le reste (libellés, intervalles, bannières, radios) est éditable depuis l'admin, rien n'est codé en dur. On peut même ajouter une source RSS ou un site à scraper sans écrire de code, et la tester à blanc avant de l'activer.
+
+Pour que l'agrégation reste fiable dans la durée, j'ai ajouté un garde-fou de format : si une source change de structure, rien n'est écrasé ni purgé, et une alerte remonte dans l'admin. Les synchronisations sont réparties dans un budget de temps adapté au plan Vercel, et une source figée est signalée automatiquement.
 
 Côté interface, j'ai travaillé une page d'accueil en tableau de bord de widgets personnalisables, des vues liste et carte (Leaflet) pour les événements et les églises, un lecteur radio flottant, un thème clair/sombre, et une recherche augmentée qui s'appuie sur Gemini et pose des questions de clarification plutôt que d'inventer une réponse.
+
+Depuis la mise en ligne, je fais évoluer le site avec l'association à partir d'un backlog découpé en lots :
+
+- **Infrastructure** : migration de la base Supabase vers l'Union européenne, déploiement sur le compte Vercel de l'association, mesure d'audience avec Vercel Analytics.
+- **Comptes** : emails d'authentification envoyés via Brevo avec des modèles en français, liens de confirmation fiabilisés.
+- **Sécurité et SEO** : anti-spam du formulaire de contact, durcissement contre les failles XSS, bases techniques du référencement (métadonnées, image de partage).
+- **Relation avec les visiteurs** : FAQ, pop-up « Votre avis », sujets de contact et lien Instagram.
