@@ -1,0 +1,43 @@
+{
+  "slug": "prospection-agentique",
+  "visible": true,
+  "ordre": 4,
+  "name": "Prospection agentique",
+  "longName": "Prospection agentique — Hermes et Obsidian",
+  "description": "Un process de prospection assisté par Hermes Agent, avec un vault Obsidian comme CRM et mémoire partagée. L'agent lit, range et prépare ; je décide et j'envoie.",
+  "hoverImage": "/images/projects/hover/prospection-agentique/hoverImage.png",
+  "tags": [
+    "Hermes Agent",
+    "Obsidian",
+    "Telegram",
+    "Git"
+  ],
+  "bg": "#2A2145",
+  "textColor": "#FFFFFF",
+  "year": "2026",
+  "features": [
+    {
+      "icon": "layers",
+      "title": "CRM en Markdown",
+      "description": "Contacts, structures et interactions sont des notes reliées entre elles, affichées en tableau par Obsidian Bases. Pas de base fermée."
+    },
+    {
+      "icon": "zap",
+      "title": "Agent joignable sur Telegram",
+      "description": "Une question en langage naturel : Hermes cherche dans le vault et répond en citant ses sources."
+    },
+    {
+      "icon": "shield",
+      "title": "Jamais d'envoi sans validation",
+      "description": "La règle est inscrite dans les consignes de l'agent : il prépare des brouillons, j'envoie moi-même."
+    },
+    {
+      "icon": "code",
+      "title": "Historique versionné",
+      "description": "Le vault est synchronisé par git entre mon ordinateur et le serveur : chaque écriture de l'agent est datée, lisible et réversible."
+    }
+  ],
+  "screenshots": [],
+  "videos": [],
+  "externalUrl": ""
+}
