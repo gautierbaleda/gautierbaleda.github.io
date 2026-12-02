@@ -1,4 +1,4 @@
-import { FileText, Mic, Heart, Swords, Palette, Timer, Grid3x3, Music, type LucideIcon } from "lucide-react";
+import { FileText, Mic, Heart, Swords, Palette, Timer, Grid3x3, Music, ListTodo, type LucideIcon } from "lucide-react";
 import { PlaygroundCard } from "./PlaygroundCard";
 import { getPlaygroundApps } from "@/content/playground";
 
@@ -31,6 +31,9 @@ const PRESENTATION: Record<string, { front: React.ReactNode }> = {
   },
   unison: {
     front: <IconFront icon={Music} />,
+  },
+  memotop: {
+    front: <IconFront icon={ListTodo} />,
   },
   "morpion-multijoueur": {
     front: <IconFront icon={Grid3x3} />,

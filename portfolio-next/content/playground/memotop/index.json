@@ -1,0 +1,19 @@
+{
+  "title": "Memotop",
+  "visible": true,
+  "ordre": 600,
+  "tools": [
+    "Claude code",
+    "Electron",
+    "JavaScript",
+    "HTML / CSS"
+  ],
+  "description": "To-do macOS toujours au premier plan, avec pomodoro et rappels — un raccourci clavier l'affiche ou la cache.",
+  "image": "/images/playground/memotop/image.png",
+  "screenshots": [
+    "/images/playground/screenshots/memotop/screenshots/0.png",
+    "/images/playground/screenshots/memotop/screenshots/1.png",
+    "/images/playground/screenshots/memotop/screenshots/2.png"
+  ],
+  "bg": "#D9E8FE"
+}

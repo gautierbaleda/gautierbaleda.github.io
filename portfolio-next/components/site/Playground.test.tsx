@@ -10,7 +10,8 @@ describe("Playground", () => {
     expect(screen.getByText("Faire-part M & G")).toBeInTheDocument();
     expect(screen.getByText("Epic Rubic")).toBeInTheDocument();
     expect(screen.getByText("Chromapix")).toBeInTheDocument();
-    expect(screen.getByText("Unison")).toBeInTheDocument();
+    expect(screen.getByText("Memotop")).toBeInTheDocument();
+    expect(screen.queryByText("Unison")).not.toBeInTheDocument();
     expect(screen.queryByText("Gogodoro")).not.toBeInTheDocument();
   });
 });
