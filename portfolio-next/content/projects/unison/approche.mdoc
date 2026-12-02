@@ -1,3 +1,13 @@
-Une PWA React 19 + TypeScript + Vite, avec Supabase pour l'authentification et le stockage des chansons, setlists et groupes en PostgreSQL. Le cœur technique — transposition, détection des sections et calcul des degrés harmoniques — est développé maison à partir d'un format texte simple avec les accords entre crochets.
+Une PWA React 19 + TypeScript + Vite, avec Supabase pour l'authentification et le stockage des chansons, setlists et groupes en PostgreSQL. Le cœur technique (transposition, détection des sections, calcul des degrés) est développé maison à partir d'un format texte simple avec les accords entre crochets.
 
-Choix d'architecture volontairement simple : pas de router, la navigation passe par un état `currentView` centralisé dans le composant racine. L'interface s'adapte au mobile (navigation basse) et au desktop (sidebar persistante), avec thème clair/sombre et export PDF des setlists via jsPDF — le formatage PDF et la sauvegarde fiable des setlists ont d'ailleurs été les deux sources de bugs les plus fréquentes du projet.
+La V2 a été menée avec Claude Code, ticket par ticket : chaque évolution suivie dans Notion, développée sur sa propre branche, puis relue et fusionnée par pull request, avec une suite de tests Vitest passée de 25 à 121 tests au fil des changements.
+
+- **Refonte graphique** : nouveau design system sur des maquettes dédiées (tons neutres chauds, accent bleu, typographies Red Hat avec une version à chasse fixe pour les accords), interface entièrement en français, nouvelle page d'accueil et tableau de bord connecté.
+- **Lecture et saisie** : mode colonnes avec détection automatique du format (67 chansons concernées), palette d'accords et saisie en degrés dans l'éditeur, degrés corrigés pour les tonalités mineures.
+- **Fiabilité** : liste des chansons allégée et paginée, texte chargé seulement à l'ouverture ; erreurs d'enregistrement affichées en français, avec retour arrière des modifications optimistes et saisies conservées.
+- **Sécurité** : suite à un audit, règles d'accès Supabase (RLS) durcies et triggers pour empêcher un membre de s'approprier ou de déplacer le contenu d'un autre.
+- **PDF** : mise en page commune au site et à l'export, police embarquée pour garder accents et alignement des accords.
+- **RGPD** : politique de confidentialité, export des données et suppression de compte, polices et CSS servis localement sans appel à des tiers, formulaire de contact relié à un scénario n8n.
+- **Maintenabilité** : éditeur de setlists découpé de 1366 à 124 lignes, en composants et hooks dédiés, sans changement de comportement.
+
+L'application a quitté Vercel pour un hébergement Hostinger, migré vers un nouveau projet Supabase avec reprise des données, et tourne sur son propre domaine.
