@@ -4,13 +4,14 @@
   "ordre": 6,
   "name": "Unison",
   "longName": "Unison — Répertoire musical pour groupes",
-  "description": "PWA pour musiciens — chansons, transposition d'accords, setlists exportables et gestion de groupes, en React et Supabase.",
+  "description": "PWA pour musiciens : chansons, transposition et lecture en degrés, setlists exportables et groupes. Une V2 refondue, fiabilisée et sécurisée, en React et Supabase.",
   "hoverImage": "/images/projects/hover/unison/hoverImage.png",
   "tags": [
     "React",
     "TypeScript",
     "Supabase",
-    "PWA"
+    "PWA",
+    "Claude Code"
   ],
   "bg": "#1A2333",
   "textColor": "#FFFFFF",
@@ -18,23 +19,23 @@
   "features": [
     {
       "icon": "zap",
-      "title": "Transposition à la volée",
-      "description": "Changement de tonalité instantané, avec affichage en degrés harmoniques pour apprendre la structure plutôt que les notes."
+      "title": "Transposition et degrés",
+      "description": "Changement de tonalité instantané, lecture et saisie en degrés harmoniques, y compris en mineur."
     },
     {
       "icon": "layers",
-      "title": "Setlists exportables en PDF",
-      "description": "Création de setlists pour concerts et répétitions, avec export PDF via jsPDF."
-    },
-    {
-      "icon": "users",
-      "title": "Groupes et partage de répertoire",
-      "description": "Gestion de bands, invitations et partage de répertoire entre musiciens."
+      "title": "Deux façons de lire",
+      "description": "Accords au-dessus des paroles ou en colonnes, détectés automatiquement, avec diagrammes de doigtés en marge."
     },
     {
       "icon": "rocket",
-      "title": "Mode performance",
-      "description": "Interface épurée pensée pour la scène, grande lisibilité et navigation sans quitter les mains du clavier."
+      "title": "Setlists et mode scène",
+      "description": "Préparation des concerts, ton propre à chaque morceau, export PDF fidèle au site et défilement automatique sur scène."
+    },
+    {
+      "icon": "users",
+      "title": "Groupes et partage",
+      "description": "Répertoire commun entre musiciens, invitations, droits de chacun protégés par les règles d'accès de la base."
     }
   ],
   "screenshots": [
@@ -45,5 +46,5 @@
     "/images/projects/screenshots/unison/screenshots/4.png",
     "/images/projects/screenshots/unison/screenshots/5.png"
   ],
-  "externalUrl": "https://chord-craft.vercel.app/"
+  "externalUrl": "https://unison.avanly.fr/"
 }
