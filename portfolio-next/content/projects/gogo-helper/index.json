@@ -3,7 +3,7 @@
   "visible": true,
   "ordre": 3,
   "name": "GoGo Helper",
-  "longName": "GoGo Helper — Helpdesk Power Apps et assistant Copilot",
+  "longName": "GoGo Helper • Helpdesk Power Apps et assistant Copilot",
   "description": "Solution de ticketing helpdesk en Power Apps Code App sur une liste SharePoint, complétée par un assistant Copilot accessible depuis Teams.",
   "hoverImage": "/images/projects/hover/gogo-helper/hoverImage.png",
   "pageImage": "/images/projects/page/gogo-helper/pageImage.png",

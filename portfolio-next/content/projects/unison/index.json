@@ -3,7 +3,7 @@
   "visible": true,
   "ordre": 6,
   "name": "Unison",
-  "longName": "Unison — Répertoire musical pour groupes",
+  "longName": "Unison • Répertoire musical pour groupes",
   "description": "PWA pour musiciens : chansons, transposition et lecture en degrés, setlists exportables et groupes. Une V2 refondue, fiabilisée et sécurisée, en React et Supabase.",
   "hoverImage": "/images/projects/hover/unison/hoverImage.png",
   "tags": [

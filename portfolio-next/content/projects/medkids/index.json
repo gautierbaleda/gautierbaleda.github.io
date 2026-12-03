@@ -3,8 +3,8 @@
   "visible": true,
   "ordre": 5,
   "name": "Medkids",
-  "longName": "Medkids — Pré-diagnostic pédiatrique",
-  "description": "App de pré-diagnostic ludique pour enfants — avatar corporel interactif, questionnaire adapté et synthèse partageable aux soignants.",
+  "longName": "Medkids • Pré-diagnostic pédiatrique",
+  "description": "App de pré-diagnostic ludique pour enfants • avatar corporel interactif, questionnaire adapté et synthèse partageable aux soignants.",
   "hoverImage": "/images/projects/hover/medkids/hoverImage.png",
   "tags": [
     "WeWeb",

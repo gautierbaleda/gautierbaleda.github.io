@@ -8,7 +8,7 @@
     "Supabase",
     "PWA"
   ],
-  "description": "PWA pour musiciens — chansons, transposition d'accords, setlists exportables et gestion de groupes, en React et Supabase.",
+  "description": "PWA pour musiciens • chansons, transposition d'accords, setlists exportables et gestion de groupes, en React et Supabase.",
   "image": "/images/playground/unison/image.png",
   "screenshots": [
     "/images/playground/screenshots/unison/screenshots/0.png",

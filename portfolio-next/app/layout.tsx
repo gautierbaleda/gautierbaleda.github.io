@@ -15,8 +15,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gautier Baleda — Product Builder",
-  description: "Product Builder — je construis des outils sur mesure.",
+  title: "Gautier Baleda • Product Builder",
+  description: "Product Builder • je construis des outils sur mesure.",
 };
 
 export default function RootLayout({

@@ -3,8 +3,8 @@
   "visible": false,
   "ordre": 7,
   "name": "Jujube",
-  "longName": "Jujube — Gestion de foyer à deux",
-  "description": "App de gestion de foyer à deux — tâches ménagères, suivi d'humeur et budget partagé, en PWA React/Supabase.",
+  "longName": "Jujube • Gestion de foyer à deux",
+  "description": "App de gestion de foyer à deux • tâches ménagères, suivi d'humeur et budget partagé, en PWA React/Supabase.",
   "hoverImage": "/images/projects/hover/jujube/hoverImage.png",
   "tags": [
     "React",
