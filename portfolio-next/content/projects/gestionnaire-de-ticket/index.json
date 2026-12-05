@@ -3,8 +3,8 @@
   "visible": false,
   "ordre": 9,
   "name": "Gestionnaire de ticket",
-  "longName": "Gestionnaire de ticket — Support client automatisé",
-  "description": "Système de suivi de tickets de support automatisé — priorisation par score, validation d'email et gestion des délais, via Airtable, Fillout et Make.",
+  "longName": "Gestionnaire de ticket • Support client automatisé",
+  "description": "Système de suivi de tickets de support automatisé • priorisation par score, validation d'email et gestion des délais, via Airtable, Fillout et Make.",
   "hoverImage": "/images/projects/hover/gestionnaire-de-ticket/hoverImage.png",
   "tags": [
     "Airtable",

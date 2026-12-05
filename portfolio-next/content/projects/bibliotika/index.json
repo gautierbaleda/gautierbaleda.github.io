@@ -3,7 +3,7 @@
   "visible": false,
   "ordre": 1000,
   "name": "Bibliotika",
-  "longName": "Bibliotika — Bibliothèque musicale centralisée",
+  "longName": "Bibliotika • Bibliothèque musicale centralisée",
   "description": "Synchronisation automatique d'une playlist Spotify vers Notion pour centraliser accords, paroles et tonalités de chaque chanson en un seul endroit.",
   "tags": [
     "Make",

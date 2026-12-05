@@ -8,7 +8,7 @@
     "GSAP",
     "Google Apps Script"
   ],
-  "description": "Site de faire-part de mariage interactif — enveloppe animée, RSVP connecté à Google Sheets et version imprimable, en React sans build.",
+  "description": "Site de faire-part de mariage interactif • enveloppe animée, RSVP connecté à Google Sheets et version imprimable, en React sans build.",
   "image": "/images/playground/faire-part-m-et-g/image.png",
   "video": "/videos/playground/faire-part-m-et-g/video.mp4",
   "screenshots": [

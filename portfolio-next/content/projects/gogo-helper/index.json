@@ -3,7 +3,7 @@
   "visible": true,
   "ordre": 3,
   "name": "GoGo Helper",
-  "longName": "GoGo Helper — Helpdesk Power Apps et assistant Copilot",
+  "longName": "GoGo Helper • Helpdesk Power Apps et assistant IA Copilot",
   "description": "Solution de ticketing helpdesk en Power Apps Code App sur une liste SharePoint, complétée par un assistant Copilot accessible depuis Teams.",
   "hoverImage": "/images/projects/hover/gogo-helper/hoverImage.png",
   "pageImage": "/images/projects/page/gogo-helper/pageImage.png",
@@ -45,13 +45,13 @@
     "/images/projects/screenshots/gogo-helper/screenshots/2.png",
     "/images/projects/screenshots/gogo-helper/screenshots/3.png",
     "/images/projects/screenshots/gogo-helper/screenshots/4.png",
-    "/images/projects/screenshots/gogo-helper/screenshots/9.webp",
-    "/images/projects/screenshots/gogo-helper/screenshots/10.webp",
-    "/images/projects/screenshots/gogo-helper/screenshots/11.webp",
     "/images/projects/screenshots/gogo-helper/screenshots/5.webp",
     "/images/projects/screenshots/gogo-helper/screenshots/6.webp",
     "/images/projects/screenshots/gogo-helper/screenshots/7.webp",
-    "/images/projects/screenshots/gogo-helper/screenshots/8.webp"
+    "/images/projects/screenshots/gogo-helper/screenshots/8.webp",
+    "/images/projects/screenshots/gogo-helper/screenshots/9.webp",
+    "/images/projects/screenshots/gogo-helper/screenshots/10.webp",
+    "/images/projects/screenshots/gogo-helper/screenshots/11.webp"
   ],
   "videos": [],
   "externalUrl": "https://github.com/DoubleRiz/gogo-helper"

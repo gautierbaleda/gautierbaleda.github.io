@@ -1,9 +1,9 @@
 {
   "slug": "prospection-agentique",
-  "visible": true,
+  "visible": false,
   "ordre": 4,
   "name": "Prospection agentique",
-  "longName": "Prospection agentique — Hermes et Obsidian",
+  "longName": "Prospection agentique • Hermes et Obsidian",
   "description": "Un process de prospection assisté par Hermes Agent, avec un vault Obsidian comme CRM et mémoire partagée. L'agent lit, range et prépare ; je décide et j'envoie.",
   "hoverImage": "/images/projects/hover/prospection-agentique/hoverImage.png",
   "tags": [
@@ -38,6 +38,5 @@
     }
   ],
   "screenshots": [],
-  "videos": [],
-  "externalUrl": ""
+  "videos": []
 }
