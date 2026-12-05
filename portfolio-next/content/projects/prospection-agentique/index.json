@@ -1,6 +1,6 @@
 {
   "slug": "prospection-agentique",
-  "visible": true,
+  "visible": false,
   "ordre": 4,
   "name": "Prospection agentique",
   "longName": "Prospection agentique • Hermes et Obsidian",
@@ -38,6 +38,5 @@
     }
   ],
   "screenshots": [],
-  "videos": [],
-  "externalUrl": ""
+  "videos": []
 }
